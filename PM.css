@@ -1,0 +1,84 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+}
+
+/* Form styling */
+
+form{
+background:white;
+padding:20px;
+border-radius:8px;
+margin-bottom:30px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:8px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+padding:10px 15px;
+border:none;
+background:#007BFF;
+color:white;
+border-radius:4px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+/* Profile cards */
+
+.profile-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100px;
+height:100px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.remove-btn{
+margin-top:10px;
+background:red;
+}
+
+.edit-btn {
+    margin-top: 10px;
+    margin-left: 8px;
+    background: #28a745;
+}
+
+.edit-btn:hover {
+    background: #218838;
+}
